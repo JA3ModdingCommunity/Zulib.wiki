@@ -46,3 +46,22 @@
     })
 
     cthPresets.ASniperRifleShot:SortPresets()
+
+# Uninstall/Disable Routine
+## Simple Example
+    function OnMsg.ReloadLua()
+      local isBeingDisabled = not table.find(ModsLoaded, 'id', CurrentModId)
+      if isBeingDisabled then
+        print('OH NO I AM BEING DISABLED :-( THIS IS A SAD DAY')
+      end
+    end
+
+## On Disable example remove a Preset
+    function OnMsg.ReloadLua()
+      local isBeingDisabled = not table.find(ModsLoaded, 'id', CurrentModId)
+      if isBeingDisabled then
+        if Presets.ChanceToHitModifier.Default.ASniperRifleShot then
+          Presets.ChanceToHitModifier.Default.ASniperRifleShot:Done()
+        end
+      end
+    end
