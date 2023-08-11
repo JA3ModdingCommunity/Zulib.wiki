@@ -47,7 +47,7 @@
 
     cthPresets.ASniperRifleShot:SortPresets()
 
-# Uninstall/Disable Routine
+# Cleanup Code on Disable Mod (Uninstall Routine)
 ## Simple Example
     function OnMsg.ReloadLua()
       local isBeingDisabled = not table.find(ModsLoaded, 'id', CurrentModId)
