@@ -56,7 +56,7 @@
       end
     end
 
-## On Disable example remove a Preset
+## Example: On Disable remove Preset
     function OnMsg.ReloadLua()
       local isBeingDisabled = not table.find(ModsLoaded, 'id', CurrentModId)
       if isBeingDisabled then
