@@ -1,6 +1,6 @@
 # Presets
 
-# Change msg_reactions and variables
+## Change msg_reactions and variables
     ForEachPreset('CharacterEffectCompositeDef', function(p)
       if p.id == 'ClaustrophobiaChecked' then
       
@@ -20,7 +20,7 @@
       end
     end)
 
-# Change Preset Parameters
+## Change Preset Parameters
     for _, param in ipairs(CombatActions.GrizzlyPerk.Parameters) do
       if param.Name == 'rechargeTime' then
         param.Value = 10
@@ -28,12 +28,12 @@
     end
     g_PresetParamCache[CombatActions.GrizzlyPerk]['rechargeTime'] = 10
 
-# Safest PlaceObj FirstLoad
+## Safest PlaceObj FirstLoad
     if FirstLoad then
       PlaceObj(bla)
     end
 
-# Safe PlaceObj for rapid change/edit cycle
+## Safe PlaceObj for rapid change/edit cycle
     local cthPresets = Presets.ChanceToHitModifier.Default
     if cthPresets.ASniperRifleShot then
       cthPresets.ASniperRifleShot:Done()
