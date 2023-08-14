@@ -14,3 +14,11 @@ To run the game below the lowest or above the highest preset options you need to
 This code asset will contain the whole content of [options.lua](https://github.com/audaki/ja3-lua-and-data/blob/main/Packs/_Lua/CommonLua/Core/options.lua)
 
 In your mod´s code asset you can now edit and finetune all the settings and their values. Be aware that  TR_ChunkSize and  TR_MaxChunks are known to be the cause of crashes on game startup when there is invalid settings(too high or too low or the numbers match badly)
+
+
+## Add Graphical Assets to your Mod
+
+Some graphical assets require a specific path in your mod! Otherwise, your mod will appear to be 100% functional and working localy, but once packed into a .hpk and send to workshop the graphic assets will be broken and not appear to people that not have the mod extracted to %appdata%
+
+A good example is all Nationalities lib, this mod requires the flag graphics in %MODFOLDER%/icons/Flags
+Another good example is Remine, wich adds a sector operation and a icon for the operation. It required the sector operation icon in %MODFOLDER%/icons otherwise it would not show up in the packed mod.
