@@ -29,7 +29,9 @@
     g_PresetParamCache[CombatActions.GrizzlyPerk]['rechargeTime'] = 10
 
 ## Set Preset Parameters on own PlaceObj
-    g_PresetParamCache[CombatActions.OurOwnPerk]['rechargeTime'] = 10
+    g_PresetParamCache[WeaponComponentEffects.FasterWeaponReady] = {
+      ready_ap = 1
+    }
 
 ## Safest PlaceObj FirstLoad
     if FirstLoad then
