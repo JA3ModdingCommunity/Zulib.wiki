@@ -29,12 +29,7 @@
     g_PresetParamCache[CombatActions.GrizzlyPerk]['rechargeTime'] = 10
 
 ## Set Preset Parameters on own PlaceObj
-    for _, param in ipairs(CombatActions.GrizzlyPerk.Parameters) do
-      if param.Name == 'rechargeTime' then
-        param.Value = 10
-      end
-    end
-    g_PresetParamCache[CombatActions.GrizzlyPerk]['rechargeTime'] = 10
+    g_PresetParamCache[CombatActions.OurOwnPerk]['rechargeTime'] = 10
 
 ## Safest PlaceObj FirstLoad
     if FirstLoad then
