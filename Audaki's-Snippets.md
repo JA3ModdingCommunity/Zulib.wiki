@@ -73,7 +73,9 @@
 
 # Hook/Wrap/Modify methods
 ## Chain an original function
+
 With Global variable
+
     if not audaOrigSpawnMilitia then
       audaOrigSpawnMilitia = SpawnMilitia
     end
@@ -83,6 +85,7 @@ With Global variable
     end
     
 Alternative:
+
     if FirstLoad then
       local audaOrigSpawnMilitia = SpawnMilitia
       
