@@ -21,4 +21,5 @@ In your mod´s code asset you can now edit and finetune all the settings and the
 Some graphical assets require a specific path in your mod! Otherwise, your mod will appear to be 100% functional and working localy, but once packed into a .hpk and send to workshop the graphic assets will be broken and not appear to people that not have the mod extracted to %appdata%
 
 A good example is all Nationalities lib, this mod requires the flag graphics in %MODFOLDER%/icons/Flags
+
 Another good example is Remine, wich adds a sector operation and a icon for the operation. It required the sector operation icon in %MODFOLDER%/icons otherwise it would not show up in the packed mod.
