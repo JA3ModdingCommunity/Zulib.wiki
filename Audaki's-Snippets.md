@@ -23,11 +23,15 @@
     end)
 
 ## Change Preset Parameters
+
+    -- First: Set in Preset
     for _, param in ipairs(CombatActions.GrizzlyPerk.Parameters) do
       if param.Name == 'rechargeTime' then
         param.Value = 10
       end
     end
+
+    -- Second: Set in Preset Cache
     g_PresetParamCache[CombatActions.GrizzlyPerk]['rechargeTime'] = 10
 
 ## Set Preset Parameters on own PlaceObj
