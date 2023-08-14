@@ -79,6 +79,7 @@ With Global variable
     if not audaOrigSpawnMilitia then
       audaOrigSpawnMilitia = SpawnMilitia
     end
+
     function SpawnMilitia(...)
       -- [..]
     end
@@ -87,6 +88,7 @@ Alternative:
 
     if FirstLoad then
       local audaOrigSpawnMilitia = SpawnMilitia
+
       function SpawnMilitia(...)
       -- [..]
       end
