@@ -32,5 +32,5 @@ When creating new maps, keep in mind that there is a large veriete of oversized 
 ![](https://media.discordapp.net/attachments/1129068732992458792/1140954766466359296/image.png?width=600&height=338)
 ![](https://media.discordapp.net/attachments/1129068732992458792/1140954950650843257/image.png?width=55&height=52)
 
-![](https://media.discordapp.net/attachments/1129068732992458792/1140963860522745896/image.png?width=550&height=338)
-![](https://media.discordapp.net/attachments/1129068732992458792/1140964961187790868/image.png?width=600&height=338)
+![](https://media.discordapp.net/attachments/1129068732992458792/1140963860522745896/image.png?width=500&height=290)
+![](https://media.discordapp.net/attachments/1129068732992458792/1140964961187790868/image.png?width=500&height=290)
