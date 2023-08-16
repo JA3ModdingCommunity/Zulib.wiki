@@ -23,3 +23,14 @@ Some graphical assets require a specific path in your mod! Otherwise, your mod w
 A good example is all Nationalities lib, this mod requires the flag graphics in %MODFOLDER%/icons/Flags
 
 Another good example is Remine, wich adds a sector operation and a icon for the operation. It required the sector operation icon in %MODFOLDER%/icons otherwise it would not show up in the packed mod.
+
+
+## Re-using existing maps for new sectors
+
+When creating new maps, keep in mind that there is a large veriete of oversized maps in JA3 that only have about 15% accessible terrain (limited by invisible/visible borders). These oversized maps oftentimes offer the space to host up to 9 sector maps. Given the fact the edges of these oversized maps show part of the terrain of the surrounding sectors, sectors on the edge and border of the map offer the space for up to 6 additional sectors
+
+![](https://media.discordapp.net/attachments/1129068732992458792/1140954766466359296/image.png?width=600&height=338)
+![](https://media.discordapp.net/attachments/1129068732992458792/1140954950650843257/image.png?width=55&height=52)
+
+![](https://media.discordapp.net/attachments/1129068732992458792/1140963860522745896/image.png?width=550&height=338)
+![](https://media.discordapp.net/attachments/1129068732992458792/1140964961187790868/image.png?width=600&height=338)
