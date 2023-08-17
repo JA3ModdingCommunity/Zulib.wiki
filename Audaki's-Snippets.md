@@ -1,6 +1,23 @@
 # Presets
 
 ## Change msg_reactions and variables
+    local p = Presets.CharacterEffectCompositeDef.System.ClaustrophobiaChecked
+
+    -- Can also change member variables here
+    p.Description = T('Description')
+    p.DisplayName = T('Name')
+
+    -- Replace all MsgReaction with your own handlers
+    p.msg_reactions = {
+      PlaceObj("MsgReaction", {
+        -- bla
+      })
+    }
+
+    -- IMPORTANT: Reload the handlers with this here
+    ReloadMsgReactions()
+
+### Alternative way with ForEachPreset
     ForEachPreset('CharacterEffectCompositeDef', function(p)
       if p.id == 'ClaustrophobiaChecked' then
       
@@ -17,8 +34,6 @@
 
         -- IMPORTANT: Reload the handlers with this here
         ReloadMsgReactions()
-
-        print('hook done')
       end
     end)
 
