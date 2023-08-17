@@ -1,6 +1,7 @@
 # Presets
 
 ## Change msg_reactions and variables
+### Direct access with Presets + class + group + id
     local p = Presets.CharacterEffectCompositeDef.System.ClaustrophobiaChecked
 
     -- Can also change member variables here
