@@ -39,21 +39,20 @@
     end)
 
 ## Change Preset Parameters
+    local action = CombatActions.BurstFire
+    local params = action.Parameters
+    local param = table.find_value(params, 'Name', 'dmg_penalty')
 
-    -- First: Set in Preset
-    for _, param in ipairs(CombatActions.GrizzlyPerk.Parameters) do
-      if param.Name == 'rechargeTime' then
-        param.Value = 10
-      end
-    end
+    param.Value = -40
 
-    -- Second: Set in Preset Cache
-    g_PresetParamCache[CombatActions.GrizzlyPerk]['rechargeTime'] = 10
+    action:PostLoad()
 
-## Set Preset Parameters on own PlaceObj
-    g_PresetParamCache[WeaponComponentEffects.FasterWeaponReady] = {
-      ready_ap = 1
-    }
+action:PostLoad() is the thing that will cause the Preset Parameter Cache to be updated for this preset
+
+## Set Preset Parameters on own PlaceObj[
+    WeaponComponentEffects.FasterWeaponReady:PostLoad()
+
+action:PostLoad() is the thing that will cause the Preset Parameter Cache to be updated for this preset. Even for your own preset.
 
 ## Safest PlaceObj FirstLoad
     if FirstLoad then
