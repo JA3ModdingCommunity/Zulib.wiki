@@ -75,6 +75,8 @@ This is probably only needed when your original PlaceObj didn't go the correct w
 
 ## Proper PlaceObj for CompositeDef presets
 
+    -- Still needs code to handle reload lua and uninstall
+    
     UndefineClass("ExamplePerk")
     DefineClass.ExamplePerk = {
       __parents = {"Perk"},
