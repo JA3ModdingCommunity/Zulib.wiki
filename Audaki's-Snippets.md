@@ -54,12 +54,12 @@ action:PostLoad() is the thing that will cause the Preset Parameter Cache to be 
 
 This is probably only needed when your original PlaceObj didn't go the correct way
 
-## Safest PlaceObj FirstLoad
+## Safest PlaceObj FirstLoad (only non-composites!)
     if FirstLoad then
       PlaceObj(bla)
     end
 
-## Safe PlaceObj for rapid change/edit cycle
+## Safe PlaceObj for rapid change/edit cycle (only non-composites!)
     local cthPresets = Presets.ChanceToHitModifier.Default
     if cthPresets.ASniperRifleShot then
       cthPresets.ASniperRifleShot:Done()
