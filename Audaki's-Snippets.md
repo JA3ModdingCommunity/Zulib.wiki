@@ -112,18 +112,20 @@ This is probably only needed when your original PlaceObj didn't go the correct w
 ## Simple Example
     function OnMsg.ReloadLua()
       local isBeingDisabled = not table.find(ModsLoaded, 'id', CurrentModId)
-      if isBeingDisabled then
-        print('OH NO I AM BEING DISABLED :-( THIS IS A SAD DAY')
+      if not isBeingDisabled then
+        return
       end
+      print('OH NO I AM BEING DISABLED :-( THIS IS A SAD DAY')
     end
 
 ## Example: On Disable remove Preset
     function OnMsg.ReloadLua()
       local isBeingDisabled = not table.find(ModsLoaded, 'id', CurrentModId)
-      if isBeingDisabled then
-        if Presets.ChanceToHitModifier.Default.ASniperRifleShot then
-          Presets.ChanceToHitModifier.Default.ASniperRifleShot:Done()
-        end
+      if not isBeingDisabled then
+        return
+      end
+      if Presets.ChanceToHitModifier.Default.ASniperRifleShot then
+        Presets.ChanceToHitModifier.Default.ASniperRifleShot:Done()
       end
     end
 
