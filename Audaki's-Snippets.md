@@ -49,10 +49,10 @@
 
 action:PostLoad() is the thing that will cause the Preset Parameter Cache to be updated for this preset
 
-## Set Preset Parameters on own PlaceObj[
+## Set Preset Parameters on own PlaceObj
     WeaponComponentEffects.FasterWeaponReady:PostLoad()
 
-action:PostLoad() is the thing that will cause the Preset Parameter Cache to be updated for this preset. Even for your own preset.
+This is probably only needed when your original PlaceObj didn't go the correct way
 
 ## Safest PlaceObj FirstLoad
     if FirstLoad then
@@ -72,6 +72,39 @@ action:PostLoad() is the thing that will cause the Preset Parameter Cache to be 
     })
 
     cthPresets.ASniperRifleShot:SortPresets()
+
+## Proper PlaceObj for CompositeDef presets
+
+    UndefineClass("ExamplePerk")
+    DefineClass.ExamplePerk = {
+      __parents = {"Perk"},
+      __generated_by_class = "CharacterEffectCompositeDef",
+      object_class = "Perk",
+      DisplayName = T(875337188421, "Bond"),
+      Description = T(459288741024, "Bond Description"),
+      Icon = "UI/Icons/Perks/Bond",
+      Tier = "Personality"
+    }
+    
+    function OnMsg.ClassesBuilt()
+      PlaceObj('CharacterEffectCompositeDef', {
+        'Group', "Perk-Personality",
+        'Id', "ExamplePerk",
+        'SortKey', 10,
+        'object_class', "Perk",
+        'Parameters', {
+          PlaceObj('PresetParamNumber', {
+            'Name', "testParam",
+            'Value', 7,
+            'Tag', "<testParam>",
+          }),
+        },
+        'DisplayName', T(875337188421, "Bond"),
+        'Description', T(459288741024, "Bond Description"),
+        'Icon', "UI/Icons/Perks/Bond",
+        'Tier', "Personality",
+      })
+    end
 
 # Cleanup Code on Disable Mod (Uninstall Routine)
 ## Simple Example
