@@ -139,7 +139,7 @@ With Global variable
     end
 
     function SpawnMilitia(...)
-      -- [..]
+      -- your custom code
     end
     
 Alternative:
@@ -148,6 +148,6 @@ Alternative:
       local audaOrigSpawnMilitia = SpawnMilitia
 
       function SpawnMilitia(...)
-      -- [..]
+        -- your custom code
       end
     end
