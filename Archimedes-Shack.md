@@ -95,7 +95,7 @@ Let go Ctrl.
 
 Click on Object -> Parent -> Object. This will move the "Base" into the "Origin"
 
-![image](https://github.com/JA3ModdingCommunity/Zulib/assets/36302281/968b413e-2503-4356-bd59-c8c4cef2486e)
+![image](https://github.com/JA3ModdingCommunity/Zulib/assets/36302281/ff7d6c18-d94b-4798-920d-e0605e3106b8)
 
 
 ![image](https://github.com/JA3ModdingCommunity/Zulib/assets/36302281/0da13b12-9663-40d9-9fff-dc31622ab524)
