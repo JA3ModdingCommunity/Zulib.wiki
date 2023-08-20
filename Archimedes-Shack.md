@@ -108,6 +108,7 @@ Click on Object -> Parent -> Object. This will move the "Base" into the "Origin"
 Depending on the kind of Asset you want to import or create you will need a Collision box. This can be a duplicate of your "Base" mesh renamed to "Collision", or just a simple cube/box adjusted for the exact size of your model. Weapons do not seem to need a Collision box!
 
 "Collision" gets then added to the "Base" in the same manner we added "Base" to the "Origin"
+
 Hold Ctrl and click on "Collision" - then while still holding Ctrl click on "Base"
 Let go Ctrl.
 
