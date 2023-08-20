@@ -139,6 +139,16 @@ You can use "Texture Paint" to verify the textures are working
 
 
 
+### Exporting your Asset
+
+With your Asset fully textured the time has come to export your model into a Ja3 compatible format.
+We do this with the HGE Tools in the right toolbar that can be brought up with the hotkey "N"
+
+![image](https://github.com/JA3ModdingCommunity/Zulib/assets/36302281/d41484b7-2a25-4144-a616-bb26e48407be)
+
+
+
+
 
 
 
