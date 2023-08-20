@@ -74,8 +74,6 @@ Make sure the Plugin is installed and activated!
 Now your Blender and HG Blender Exporter Plugin is set up and you are ready to create your first Asset
 
 
-***
-
 
 ### Creating your first Asset
 
