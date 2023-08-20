@@ -105,6 +105,19 @@ Click on Object -> Parent -> Object. This will move the "Base" into the "Origin"
 ![image](https://github.com/JA3ModdingCommunity/Zulib/assets/36302281/ff7d6c18-d94b-4798-920d-e0605e3106b8)
 
 
+Depending on the kind of Asset you want to import or create you will need a Collision box. This can be a duplicate of your "Base" mesh renamed to "Collision", or just a simple cube/box adjusted for the exact size of your model. Weapons do not seem to need a Collision box!
+
+"Collision" gets then added to the "Base" in the same manner we added "Base" to the "Origin"
+Hold Ctrl and click on "Collision" - then while still holding Ctrl click on "Base"
+Let go Ctrl.
+
+Click on Object -> Parent -> Object. This will move the "Collision" into the "Base"
+
+
+![image](https://github.com/JA3ModdingCommunity/Zulib/assets/36302281/baf82240-0c6b-4f4b-9a3f-c511a9d27797)
+
+
+
 
 
 
