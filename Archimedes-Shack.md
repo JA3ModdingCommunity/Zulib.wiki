@@ -73,7 +73,8 @@ Make sure the Plugin is installed and activated!
 
 Now your Blender and HG Blender Exporter Plugin is set up and you are ready to create your first Asset
 
-Make sure your Project is empty 
+Make sure your Project is empty
+
 ![image](https://github.com/JA3ModdingCommunity/Zulib/assets/36302281/32c2a7e5-1b01-42be-8c4b-e442264799cf)
 
 First your Asset will need an empty object called "Plain Axes"
