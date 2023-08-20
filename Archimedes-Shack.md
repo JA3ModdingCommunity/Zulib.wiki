@@ -65,7 +65,7 @@ Open Blender - navigate to Edit -> Preferences -> Add-ons
 
 ![image](https://github.com/JA3ModdingCommunity/Zulib/assets/36302281/131af437-64dd-4736-acd7-7737a78148d2)
 
-Click Install -> navigate to your Modtools folder -> select "HG Blender Exporter.zip" and install. Repeat for Blender Exporter.py
+Click Install -> navigate to your Modtools folder (Jagged Alliance 3\ModTools) -> select "HG Blender Exporter.zip" and install. Repeat for Blender Exporter.py
 
 ![image](https://github.com/JA3ModdingCommunity/Zulib/assets/36302281/776eced9-23e3-415a-b615-2ad1c47fa0e6)
 
