@@ -7,6 +7,8 @@ Some very specific entries in a Mod can occassionaly get deleted in the upload p
 In such a case the Mod will work localy but wont work after subscribing to it in the workshop and running it from the workshop HPK.
 This can be avoided/circumvented by setting the file that contains the data to read only. by doing so the data will not be deleted when uploading to workshop
 
+***
+
 
 ## Run Game below lowest/above highest possible Graphic settings
 
@@ -14,6 +16,8 @@ To run the game below the lowest or above the highest preset options you need to
 This code asset will contain the whole content of [options.lua](https://github.com/audaki/ja3-lua-and-data/blob/main/Packs/_Lua/CommonLua/Core/options.lua)
 
 In your mod´s code asset you can now edit and finetune all the settings and their values. Be aware that  TR_ChunkSize and  TR_MaxChunks are known to be the cause of crashes on game startup when there is invalid settings(too high or too low or the numbers match badly)
+
+***
 
 
 ## Add Graphical Assets to your Mod
@@ -23,6 +27,8 @@ Some graphical assets require a specific path in your mod! Otherwise, your mod w
 A good example is all Nationalities lib, this mod requires the flag graphics in %MODFOLDER%/icons/Flags
 
 Another good example is Remine, wich adds a sector operation and a icon for the operation. It required the sector operation icon in %MODFOLDER%/icons otherwise it would not show up in the packed mod.
+
+***
 
 
 ## Re-using existing maps for new sectors
@@ -34,3 +40,42 @@ When creating new maps, keep in mind that there is a large variety of oversized 
 
 ![](https://media.discordapp.net/attachments/1129068732992458792/1140963860522745896/image.png?width=500&height=290)
 ![](https://media.discordapp.net/attachments/1129068732992458792/1140964961187790868/image.png?width=500&height=290)
+
+***
+
+## Importing new 3d models into the game
+
+To import new 3d models into Ja3 as of 20.08.2023, a modified version of the Stranded Alien Dawn modtools is required wich are temporarily hosted here:
+
+[Modtools](https://files.catbox.moe/gj44v1.zip)
+
+Blender is required to import the 3d models into a Ja3 compatible format:
+
+[Blender](https://www.blender.org/download/)
+
+### Setting up the mod tools
+
+Unzipp the content of the modified mod tools to your Ja3 installation folder, for steam this will be "steamapps\common\Jagged Alliance 3\ModTools"
+
+![image](https://github.com/JA3ModdingCommunity/Zulib/assets/36302281/1e1e221b-cc61-4507-bf4f-dac2f8637067)
+
+The path is very important!
+
+Open Blender - navigate to Edit -> Preferences -> Add-ons
+
+![image](https://github.com/JA3ModdingCommunity/Zulib/assets/36302281/131af437-64dd-4736-acd7-7737a78148d2)
+
+Click Install -> navigate to your Modtools folder -> select "HG Blender Exporter.zip" and install. Repeat for Blender Exporter.py
+
+![image](https://github.com/JA3ModdingCommunity/Zulib/assets/36302281/776eced9-23e3-415a-b615-2ad1c47fa0e6)
+
+Make sure the Plugin is installed and activated!
+
+
+
+
+
+
+
+
+
