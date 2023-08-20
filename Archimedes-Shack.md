@@ -138,6 +138,13 @@ You can use "Texture Paint" to verify the textures are working
 ![image](https://github.com/JA3ModdingCommunity/Zulib/assets/36302281/ef59a550-1e6b-48c0-9f91-a8fc79971665)
 
 
+### Adding Spots for Hands
+
+Weapons will need at least one "Spot" so the model can be held correctly.
+For this we create a new empty "Plain Axes" and rename it to "Center", then we move it into the "Base" by parenting it to the object like in the previous steps. Name the spot "Center" in HGE Tools as well.
+
+![image](https://github.com/JA3ModdingCommunity/Zulib/assets/36302281/726516de-66ba-4c21-8ce4-6bb7ccaac110)
+
 
 ### Exporting your Asset
 
