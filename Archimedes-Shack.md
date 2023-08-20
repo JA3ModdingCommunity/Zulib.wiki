@@ -133,6 +133,11 @@ Roughness for the Roughness/Metallic. Using the Metallic texture for Roughness a
 
 ![image](https://github.com/JA3ModdingCommunity/Zulib/assets/36302281/ffb7fd76-2d4c-463c-a2af-19327065261d)
 
+You can use "Texture Paint" to verify the textures are working 
+
+![image](https://github.com/JA3ModdingCommunity/Zulib/assets/36302281/ef59a550-1e6b-48c0-9f91-a8fc79971665)
+
+
 
 
 
