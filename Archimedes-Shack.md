@@ -81,9 +81,26 @@ First your Asset will need an empty object called "Plain Axes"
 
 ![image](https://github.com/JA3ModdingCommunity/Zulib/assets/36302281/d33848a1-71a0-4293-a8ba-246c545d201c)
 
-We rename this object to "Origin" in the previously empty Scene Collection. 
+We rename this object to "Origin" in the previously empty Scene Collection. Then we either create or import a new mesh
 
 ![image](https://github.com/JA3ModdingCommunity/Zulib/assets/36302281/ad930a5e-43a9-4f2f-a089-1a7ab4da21a0)
+
+
+![image](https://github.com/JA3ModdingCommunity/Zulib/assets/36302281/cc700f84-45e1-4885-989f-57648674bef8)
+![image](https://github.com/JA3ModdingCommunity/Zulib/assets/36302281/7a56f340-db14-4047-b381-92f270f562f5)
+
+
+Rename this Mesh to "Base". Hold Ctrl and click on your new mesh called "Base" - then while still holding Ctrl click on "Origin"
+Let go Ctrl.
+
+Click on Object -> Parent -> Object. This will move the "Base" into the "Origin"
+
+![image](https://github.com/JA3ModdingCommunity/Zulib/assets/36302281/968b413e-2503-4356-bd59-c8c4cef2486e)
+
+
+![image](https://github.com/JA3ModdingCommunity/Zulib/assets/36302281/0da13b12-9663-40d9-9fff-dc31622ab524)
+
+
 
 
 
