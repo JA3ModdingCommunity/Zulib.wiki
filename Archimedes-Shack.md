@@ -170,10 +170,18 @@ Here are more valid spots :
 
 ### Exporting your Asset
 
-With your Asset fully textured the time has come to export your model into a Ja3 compatible format.
+With your Asset fully textured and the spots mapped out the time has come to export your model into a Ja3 compatible format.
 We do this with the HGE Tools in the right toolbar that can be brought up with the hotkey "N"
 
 ![image](https://github.com/JA3ModdingCommunity/Zulib/assets/36302281/d41484b7-2a25-4144-a616-bb26e48407be)
+
+Remember to have your entities, meshes and spots named in HGE Tools before you export.
+Make sure there is no material or texture in "Collision".
+Now you can click on export - beaware - this makes Blender seemingly lock up, but it will just take a little while and remain unresponsive while that.
+Ignore windows warnings and just let it do its thing
+
+![image](https://github.com/JA3ModdingCommunity/Zulib/assets/36302281/11a971c8-5a45-4986-9486-47b5cdd44177)
+
 
 
 
