@@ -180,7 +180,16 @@ Make sure there is no material or texture in "Collision".
 Now you can click on export - beaware - this makes Blender seemingly lock up, but it will just take a little while and remain unresponsive while that.
 Ignore windows warnings and just let it do its thing
 
+The finished export will be in "AppData\Roaming\Jagged Alliance 3\ExportedEntities"
+
 ![image](https://github.com/JA3ModdingCommunity/Zulib/assets/36302281/11a971c8-5a45-4986-9486-47b5cdd44177)
+
+### Importing your Asset to Ja3
+
+Now we can import the newly created Asset into Ja3. To do so we navigate to the mode editor and create a new Asset->Entity
+The entity is the 3d model of our new weapon/object. we now import the new entity by selecting it in the modeditor in the Entity-Asset.
+Select your File from "AppData\Roaming\Jagged Alliance 3\ExportedEntities" and after that hit "Import".
+You can allocate the Entity to a new Inventory Item now and add the Item to a Unit
 
 
 
