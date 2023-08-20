@@ -83,6 +83,9 @@ First your Asset will need an empty object called "Plain Axes"
 
 We rename this object to "Origin" in the previously empty Scene Collection. 
 
+![image](https://github.com/JA3ModdingCommunity/Zulib/assets/36302281/ad930a5e-43a9-4f2f-a089-1a7ab4da21a0)
+
+
 
 
 
