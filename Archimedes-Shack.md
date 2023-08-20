@@ -145,6 +145,20 @@ For this we create a new empty "Plain Axes" and rename it to "Center", then we m
 
 ![image](https://github.com/JA3ModdingCommunity/Zulib/assets/36302281/726516de-66ba-4c21-8ce4-6bb7ccaac110)
 
+Assault Rifles and Rifles in general will need an additional spot called "Hand_l_grip", wich should be placed where the left hand support should be when the weapon is aimed with both hands.
+
+Here are more valid spots :
+
+
+--   { annotation = , id = 0, spot_name = Barrel, spot_type = 1048693 }
+--   { annotation = , id = 1, spot_name = Center, spot_type = 1048682 }
+--   { annotation = , id = 2, spot_name = Magazine, spot_type = 1048685 }
+--   { annotation = , id = 3, spot_name = Mount, spot_type = 1048686 }
+--   { annotation = , id = 4, spot_name = Scope, spot_type = 1048689 }
+--   { annotation = , id = 5, spot_name = Side, spot_type = 1048690 }
+--   { annotation = , id = 6, spot_name = Trigger, spot_type = 1048692 }
+--   { annotation = , id = 7, spot_name = Origin, spot_type = 1048576 }
+
 
 ### Exporting your Asset
 
