@@ -117,6 +117,7 @@ Click on Object -> Parent -> Object. This will move the "Collision" into the "Ba
 
 ![image](https://github.com/JA3ModdingCommunity/Zulib/assets/36302281/baf82240-0c6b-4f4b-9a3f-c511a9d27797)
 
+### Textures
 
 Now that we have prepared our first Asset it is time for the texturing.
 A lot of game ready 3d-models will come with proper texture packs, we just need to allocate them in Blender.
