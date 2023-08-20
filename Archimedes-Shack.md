@@ -118,6 +118,22 @@ Click on Object -> Parent -> Object. This will move the "Collision" into the "Ba
 ![image](https://github.com/JA3ModdingCommunity/Zulib/assets/36302281/baf82240-0c6b-4f4b-9a3f-c511a9d27797)
 
 
+Now that we have prepared our first Asset it is time for the texturing.
+A lot of game ready 3d-models will come with proper texture packs, we just need to allocate them in Blender.
+
+Navigate to Materials -> Haemimont Material -> Maps
+Here you can allocate the textures to the correct texture Channels. If your Asset later appears completely white in Game i suggest to limit the textures to: 
+
+Albedo for Base Color
+
+Normal for Normal Maps
+
+Roughness for the Roughness/Metallic. Using the Metallic texture for Roughness also works and makes items shiny.
+
+![image](https://github.com/JA3ModdingCommunity/Zulib/assets/36302281/ffb7fd76-2d4c-463c-a2af-19327065261d)
+
+
+
 
 
 
