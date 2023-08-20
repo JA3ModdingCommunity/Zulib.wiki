@@ -59,7 +59,9 @@ Unzipp the content of the modified mod tools to your Ja3 installation folder, fo
 
 ![image](https://github.com/JA3ModdingCommunity/Zulib/assets/36302281/1e1e221b-cc61-4507-bf4f-dac2f8637067)
 
-The path is very important!
+The path is very important! 
+
+Next create a folder "ExportedEntities" in your %appdata% Jagged Alliance 3 folder (AppData\Roaming\Jagged Alliance 3\ExportedEntities)
 
 Open Blender - navigate to Edit -> Preferences -> Add-ons
 
