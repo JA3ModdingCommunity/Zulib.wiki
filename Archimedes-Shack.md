@@ -151,13 +151,21 @@ Here are more valid spots :
 
 
 --   { annotation = , id = 0, spot_name = Barrel, spot_type = 1048693 }
+
 --   { annotation = , id = 1, spot_name = Center, spot_type = 1048682 }
+
 --   { annotation = , id = 2, spot_name = Magazine, spot_type = 1048685 }
+
 --   { annotation = , id = 3, spot_name = Mount, spot_type = 1048686 }
+
 --   { annotation = , id = 4, spot_name = Scope, spot_type = 1048689 }
+
 --   { annotation = , id = 5, spot_name = Side, spot_type = 1048690 }
+
 --   { annotation = , id = 6, spot_name = Trigger, spot_type = 1048692 }
+
 --   { annotation = , id = 7, spot_name = Origin, spot_type = 1048576 }
+
 
 
 ### Exporting your Asset
