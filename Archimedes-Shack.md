@@ -43,15 +43,14 @@ When creating new maps, keep in mind that there is a large variety of oversized 
 
 ***
 
+
 ## Importing new 3d models into the game
-
-To import new 3d models into Ja3 as of 20.08.2023, a modified version of the Stranded Alien Dawn modtools is required wich are temporarily hosted here:
-
-[Modtools](https://files.catbox.moe/gj44v1.zip)
 
 Blender is required to import the 3d models into a Ja3 compatible format:
 
 [Blender](https://www.blender.org/download/)
+
+/// Outdated Section
 
 ### Setting up the mod tools
 
@@ -62,6 +61,8 @@ Unzipp the content of the modified mod tools to your Ja3 installation folder, fo
 The path is very important! 
 
 Next create a folder "ExportedEntities" in your %appdata% Jagged Alliance 3 folder (AppData\Roaming\Jagged Alliance 3\ExportedEntities)
+
+/// outdated section end
 
 Open Blender - navigate to Edit -> Preferences -> Add-ons
 
