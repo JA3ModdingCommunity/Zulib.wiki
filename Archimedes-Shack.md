@@ -9,6 +9,13 @@ This can be avoided/circumvented by setting the file that contains the data to r
 
 ***
 
+## Font Definitions
+For customization of your mods you can use Font definitions in brakets like <style xy> Hello im a description! </style xy>
+The possible Font/Color combinations can be found in in [TextStyle.lua](https://github.com/audaki/ja3-lua-and-data/blob/main/Packs/_Data/TextStyle.lua)
+
+Comparision of unmodified vs modified description:
+![image](https://github.com/JA3ModdingCommunity/Zulib/assets/36302281/088c61ab-87fd-4496-a71f-11ad223f249f)
+
 
 ## Run Game below lowest/above highest possible Graphic settings
 
