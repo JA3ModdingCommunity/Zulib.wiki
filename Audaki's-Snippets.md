@@ -138,7 +138,7 @@ With Global variable
       Unit.audaOrigCalcCritChance = Unit.CalcCritChance
     end
 
-    Unit.CalcCritChance = function(self, weapon, target, aim, attack_pos, target_spot_group, action)
+    function Unit:CalcCritChance(weapon, target, aim, attack_pos, target_spot_group, action)
       if IsKindOf(target, "Unit") and target:HasPerk("CritChanceLowerPerk") then
         return self:GetBaseCrit(weapon) * 0.5 -- Reduce crit chance by 50% for targets with the "Eagle" perk
      end
@@ -150,7 +150,7 @@ Alternative:
     if FirstLoad then
       local Unit.audaOrigCalcCritChance = Unit.CalcCritChance
 
-      Unit.CalcCritChance(self, weapon, target, aim, attack_pos, target_spot_group, action)
+      function Unit:CalcCritChance(weapon, target, aim, attack_pos, target_spot_group, action)
         if IsKindOf(target, "Unit") and target:HasPerk("CritChanceLowerPerk") then
           return self:GetBaseCrit(weapon) * 0.5 -- Reduce crit chance by 50% for targets with the "Eagle" perk
         end
