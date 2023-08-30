@@ -134,20 +134,26 @@ This is probably only needed when your original PlaceObj didn't go the correct w
 
 With Global variable
 
-    if not audaOrigSpawnMilitia then
-      audaOrigSpawnMilitia = SpawnMilitia
+    if not Unit.audaOrigCalcCritChance then
+      Unit.audaOrigCalcCritChance = Unit.CalcCritChance
     end
 
-    function SpawnMilitia(...)
-      -- your custom code
+    Unit.CalcCritChance = function(self, weapon, target, aim, attack_pos, target_spot_group, action)
+      if IsKindOf(target, "Unit") and target:HasPerk("CritChanceLowerPerk") then
+        return self:GetBaseCrit(weapon) * 0.5 -- Reduce crit chance by 50% for targets with the "Eagle" perk
+     end
+     return self:audaOrigCalcCritChance(weapon, target, aim, attack_pos, target_spot_group, action)
     end
     
 Alternative:
 
     if FirstLoad then
-      local audaOrigSpawnMilitia = SpawnMilitia
+      local Unit.audaOrigCalcCritChance = Unit.CalcCritChance
 
-      function SpawnMilitia(...)
-        -- your custom code
+      Unit.CalcCritChance(self, weapon, target, aim, attack_pos, target_spot_group, action)
+        if IsKindOf(target, "Unit") and target:HasPerk("CritChanceLowerPerk") then
+          return self:GetBaseCrit(weapon) * 0.5 -- Reduce crit chance by 50% for targets with the "Eagle" perk
+        end
+        return self:audaOrigCalcCritChance(weapon, target, aim, attack_pos, target_spot_group, action)
       end
     end
