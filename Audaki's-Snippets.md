@@ -133,6 +133,7 @@ This is probably only needed when your original PlaceObj didn't go the correct w
 ## Chain an original function
 
 With Global variable
+
     if not audaOrigSpawnMilitia then
       audaOrigSpawnMilitia = SpawnMilitia
     end
