@@ -132,7 +132,7 @@ This is probably only needed when your original PlaceObj didn't go the correct w
 # Hook/Wrap/Modify methods
 ## Chain an original function
 
-With Global variable
+With Global variable (reversible)
 
     if not audaOrigSpawnMilitia then
       audaOrigSpawnMilitia = SpawnMilitia
@@ -142,7 +142,7 @@ With Global variable
       -- your custom code
     end
 
-Alternative:
+FirstLoad Alternative:
 
     if FirstLoad then
       local audaOrigSpawnMilitia = SpawnMilitia
