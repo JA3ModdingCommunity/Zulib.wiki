@@ -151,7 +151,8 @@ Alternative:
       end
     end
 
-Wrapping a Unit function
+### Wrapping a Unit function
+
     if not Unit.audaOrigCalcCritChance then
       Unit.audaOrigCalcCritChance = Unit.CalcCritChance
     end
