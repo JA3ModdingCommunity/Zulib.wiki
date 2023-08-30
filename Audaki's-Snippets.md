@@ -161,6 +161,6 @@ Alternative:
     function Unit:CalcCritChance(weapon, target, aim, attack_pos, target_spot_group, action)
       if IsKindOf(target, "Unit") and target:HasPerk("CritChanceLowerPerk") then
         return self:GetBaseCrit(weapon) * 0.5 -- Reduce crit chance by 50% for targets with the "Eagle" perk
-     end
-     return self:audaOrigCalcCritChance(weapon, target, aim, attack_pos, target_spot_group, action)
+      end
+      return self:audaOrigCalcCritChance(weapon, target, aim, attack_pos, target_spot_group, action)
     end
