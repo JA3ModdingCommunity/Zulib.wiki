@@ -202,6 +202,53 @@ The entity is the 3d model of our new weapon/object. we now import the new entit
 Select your File from "AppData\Roaming\Jagged Alliance 3\ExportedEntities" and after that hit "Import".
 You can allocate the Entity to a new Inventory Item now and add the Item to a Unit
 
+### Adjusting Color, Roughness, Metallic
+
+Some 3D-models appear broken and with maximum roughness after import to the JA3 Engine.
+
+Here is an Example:
+
+
+![image (9)](https://github.com/JA3ModdingCommunity/Zulib/assets/36302281/0fb0791f-ce09-4227-813e-6ee4ae566d79)
+
+
+To "fix" the rough and immersion breaking appearance of these objects it is necessary to make use of the ColorModifier in the following way:
+First add an code asset to your mod and open it with a texteditor
+
+The following function contains everything necessary and can be extended:
+
+    function SetupWeaponCustomColorMod(invItem, color, roughness, metallic)
+       invItem.UpdateColorMod = function(self, vis)
+        vis = vis or self.visual_obj
+        if not IsValid(vis) or vis.weapon ~= self then return end
+
+        vis["SetColorModifier"](vis, RGBRM(color, roughness, metallic))
+        local attachments = vis:GetAttaches()
+        for i, attach in pairs(vis.parts) do
+            attach["SetColorModifier"](attach, RGBRM(color, roughness, metallic))
+        end
+       end
+    end
+    function OnMsg.ClassesBuilt()
+	SetupWeaponCustomColorMod(Taurus38, RGBA(127, 127, 127, 255), -90, 65)		
+    end
+
+
+
+Now save your code asset in the texteditor and save the mod in JA3 Modeditor. After restarting JA3 the result is this:
+
+![image (10)](https://github.com/JA3ModdingCommunity/Zulib/assets/36302281/4ca5e41b-9048-437b-96a1-b924473290e6)
+
+
+you can extend the list by adding and adjusting a new line to the second function like this
+
+    function OnMsg.ClassesBuilt()
+	SetupWeaponCustomColorMod(Taurus38, RGBA(127, 127, 127, 255), -90, 65)
+        SetupWeaponCustomColorMod(Your_Weapon_ID, RGBA(127, 127, 127, 255), 0, 0)			
+    end
+
+
+
 
 
 
