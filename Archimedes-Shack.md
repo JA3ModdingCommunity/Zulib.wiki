@@ -152,7 +152,7 @@ You can use "Texture Paint" to verify the textures are working
 ### Adding Spots for Hands
 
 Weapons will need at least one "Spot" so the model can be held correctly.
-For this we create a new empty "Plain Axes" and rename it to "Center", then we move it into the "Base" by parenting it to the object like in the previous steps. Name the spot "Center" in HGE Tools as well. Adjust the position of "Center" spot close to where the trigger finger needs to be
+For this we create a new empty "Plain Axes" and rename it to "Trigger", then we move it into the "Base" by parenting it to the object like in the previous steps. Name the spot "Trigger" in HGE Tools as well. Adjust the position of "Trigger" spot close to where the trigger finger needs to be. The Weapon grip should be aligned so that the scene origin is in the middle with a 1 finger wide height difference to the "Trigger" spot
 
 ![image](https://github.com/JA3ModdingCommunity/Zulib/assets/36302281/726516de-66ba-4c21-8ce4-6bb7ccaac110)
 
