@@ -36,11 +36,11 @@ A good example is all Nationalities lib, this mod requires the flag graphics in 
 
 Another good example is Remine, wich adds a sector operation and a icon for the operation. It required the sector operation icon in %MODFOLDER%/icons otherwise it would not show up in the packed mod.
 
-Here are some infos regarding Imge format:
+Here are some infos regarding Image format:
 
-¦------------------------------¦
-¦MercsPortraits (Head Portrait)¦
-¦------------------------------¦
+    ¦------------------------------¦
+    ¦MercsPortraits (Head Portrait)¦
+    ¦------------------------------¦
 
         width = 300
        height = 300
@@ -49,13 +49,13 @@ Here are some infos regarding Imge format:
     arraySize = 1
        format = BC7_UNORM_SRGB
     dimension = 2D
-   alpha mode = Unknown
+    alpha mode = Unknown
        images = 9
-   pixel size = 118 (KB)
+    pixel size = 118 (KB)
 
-¦------------------------------¦
-¦    Mercs (Body Portrait)     ¦
-¦------------------------------¦
+    ¦------------------------------¦
+    ¦    Mercs (Body Portrait)     ¦
+    ¦------------------------------¦
 
         width = 2000
        height = 2000
@@ -64,13 +64,13 @@ Here are some infos regarding Imge format:
     arraySize = 1
        format = BC7_UNORM_SRGB
     dimension = 2D
-   alpha mode = Unknown
+    alpha mode = Unknown
        images = 11
-   pixel size = 5210 (KB)
+    pixel size = 5210 (KB)
 
-¦------------------------------¦
-¦        Icons (Items)         ¦
-¦------------------------------¦
+    ¦------------------------------¦
+    ¦        Icons (Items)         ¦
+    ¦------------------------------¦
 
         width = 108
        height = 110
@@ -79,13 +79,13 @@ Here are some infos regarding Imge format:
     arraySize = 1
        format = BC7_UNORM_SRGB
     dimension = 2D
-   alpha mode = Unknown
+    alpha mode = Unknown
        images = 7
-   pixel size = 15 (KB)
+    pixel size = 15 (KB)
 
-¦------------------------------¦
-¦        Icons (Perks)         ¦
-¦------------------------------¦
+    ¦------------------------------¦
+    ¦        Icons (Perks)         ¦
+    ¦------------------------------¦
 
         width = 68
        height = 68
@@ -94,9 +94,9 @@ Here are some infos regarding Imge format:
     arraySize = 1
        format = BC7_UNORM_SRGB
     dimension = 2D
-   alpha mode = Unknown
+    alpha mode = Unknown
        images = 7
-   pixel size = 6 (KB)
+    pixel size = 6 (KB)
 
 ***
 
